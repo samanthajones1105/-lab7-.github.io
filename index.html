@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Визитка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Секция 1: главный экран сайта-визитки -->
+  <section class="hero" id="top">
+    <div class="hero__text">
+      <p class="eyebrow">Web-дизайн · Минск</p>
+      <h1>Привет! Я <span class="accent">Александра</span> — веб-дизайнер</h1>
+      <h2>Создаю яркие и современные сайты на HTML и CSS</h2>
+      <p class="lead">Студентка 3 курса Академии управления. Верстаю аккуратные адаптивные страницы и превращаю идеи в понятные, красивые интерфейсы.</p>
+      <div class="cta">
+        <a class="btn btn--primary" href="#contact">Связаться со мной</a>
+        <a class="btn btn--ghost" href="#about">Смотреть дальше <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+
+    <figure class="hero__photo">
+      <img src="images/me.jpg" alt="Фоточка" width="480" height="600">
+      <figcaption class="badge">3 курс · УИР-2</figcaption>
+    </figure>
+
+    <ul class="stack" aria-label="Мои инструменты">
+      <li>HTML5</li><li>CSS3</li><li>Figma</li><li>JavaScript</li><li>Git</li>
+    </ul>
+  </section>
+
+  <!-- Секция 2: Мои достижения -->
+  <section class="achievements" id="about">
+    <div class="achievements__inner">
+      <div class="achievements__head">
+        <p class="eyebrow">Раздел 02</p>
+        <h2>Мои достижения</h2>
+        <p>Небольшие шаги, из которых складывается профессия: от первой страницы до адаптивных макетов.</p>
+      </div>
+      <div class="cards">
+        <article class="achievement">
+          <div class="achievement__img"><img src="images/ach-1.svg" alt="Иллюстрация: Первая визитка" width="320" height="200"></div>
+          <div class="achievement__body">
+            <h3>Первая визитка</h3>
+            <p>Собрала адаптивный сайт-визитку на HTML и CSS: заголовки, фото, кнопки и ссылки.</p>
+            <a class="btn btn--accent" href="#">Подробнее</a>
+          </div>
+        </article>
+        <article class="achievement">
+          <div class="achievement__img"><img src="images/ach-2.svg" alt="Иллюстрация: Освоила Flexbox" width="320" height="200"></div>
+          <div class="achievement__body">
+            <h3>Освоила Flexbox</h3>
+            <p>Научилась строить гибкие макеты: карточки в ряд на компьютере и в колонку на телефоне.</p>
+            <a class="btn btn--accent" href="#">Подробнее</a>
+          </div>
+        </article>
+        <article class="achievement">
+          <div class="achievement__img"><img src="images/ach-3.svg" alt="Иллюстрация: Селекторы CSS" width="320" height="200"></div>
+          <div class="achievement__body">
+            <h3>Селекторы CSS</h3>
+            <p>Оформила страницу без единого встроенного стиля — только через CSS-селекторы.</p>
+            <a class="btn btn--accent" href="#">Подробнее</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Секция 3: Технологии, которыми я владею -->
+  <section class="tech" id="tech">
+    <div class="tech__inner">
+      <div class="tech__head">
+        <p class="eyebrow">Раздел 03</p>
+        <h2>Технологии, которыми я владею</h2>
+        <p>Инструменты, с помощью которых я превращаю макеты в живые адаптивные сайты.</p>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-card">
+          <div class="tech-card__icon"><img src="images/tech-html.svg" alt="Иконка: HTML5" width="72" height="72"></div>
+          <div class="tech-card__body">
+            <h3>HTML5</h3>
+            <p>Семантическая разметка: заголовки, секции, списки, таблицы, формы и изображения.</p>
+          </div>
+        </article>
+        <article class="tech-card">
+          <div class="tech-card__icon"><img src="images/tech-css.svg" alt="Иконка: CSS3" width="72" height="72"></div>
+          <div class="tech-card__body">
+            <h3>CSS3</h3>
+            <p>Селекторы, переменные, градиенты, тени, анимации и аккуратное оформление страниц.</p>
+          </div>
+        </article>
+        <article class="tech-card">
+          <div class="tech-card__icon"><img src="images/tech-flex.svg" alt="Иконка: Flexbox" width="72" height="72"></div>
+          <div class="tech-card__body">
+            <h3>Flexbox</h3>
+            <p>Гибкие одномерные макеты: выравнивание, порядок блоков, карточки в ряд и в колонку.</p>
+          </div>
+        </article>
+        <article class="tech-card">
+          <div class="tech-card__icon"><img src="images/tech-grid.svg" alt="Иконка: CSS Grid" width="72" height="72"></div>
+          <div class="tech-card__body">
+            <h3>CSS Grid</h3>
+            <p>Двумерные сетки: именованные области, fr-единицы, auto-fit и minmax.</p>
+          </div>
+        </article>
+        <article class="tech-card">
+          <div class="tech-card__icon"><img src="images/tech-responsive.svg" alt="Иконка: Адаптивная вёрстка" width="72" height="72"></div>
+          <div class="tech-card__body">
+            <h3>Адаптивная вёрстка</h3>
+            <p>Медиазапросы @media, относительные единицы, страницы для телефона, планшета и ПК.</p>
+          </div>
+        </article>
+        <article class="tech-card">
+          <div class="tech-card__icon"><img src="images/tech-git.svg" alt="Иконка: Git и GitHub Pages" width="72" height="72"></div>
+          <div class="tech-card__body">
+            <h3>Git и GitHub Pages</h3>
+            <p>Хранение версий проекта и публикация сайтов на GitHub Pages.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Секция 4: Обратная связь -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <div class="contact__head">
+        <p class="eyebrow">Раздел 04</p>
+        <h2>Обратная связь</h2>
+        <p>Есть вопрос, идея или предложение по сайту? Напишите мне, и я отвечу в течение пары дней.</p>
+      </div>
+      <div class="contact__grid">
+        <aside class="info">
+          <h3>Контакты</h3>
+          <ul>
+            <li><span class="ico">✉</span><div><b>Почта</b><a href="mailto:oaovtovrvrovoovo@gmail.com">oaovtovrvrovoovo@gmail.com</a></div></li>
+            <li><span class="ico">⌖</span><div><b>Город</b>Минск, Беларусь</div></li>
+            <li><span class="ico">◷</span><div><b>Время ответа</b>1–2 рабочих дня</div></li>
+          </ul>
+          <p class="info__note">Все поля формы проверяются прямо на странице, а отправленные сообщения сохраняются ниже.</p>
+        </aside>
+
+        <div class="fbwrap">
+          <form class="fb" id="fb" novalidate>
+            <div class="row2">
+              <label class="field"><span>Ваше имя</span><input name="name" type="text" autocomplete="name" placeholder="Введите имя"><small class="err" data-for="name"></small></label>
+              <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" placeholder="your@example.com"><small class="err" data-for="email"></small></label>
+            </div>
+            <label class="field"><span>Тема</span>
+              <select name="topic"><option>Вопрос</option><option>Предложение по сайту</option><option>Сотрудничество</option><option>Другое</option></select>
+            </label>
+            <label class="field"><span>Сообщение <em id="fb-count">0 / 500</em></span>
+              <textarea name="message" rows="5" maxlength="500" placeholder="Расскажите, что хотите обсудить…"></textarea><small class="err" data-for="message"></small>
+            </label>
+            <fieldset class="rate"><legend>Оцените сайт</legend>
+              <div class="stars">
+                <input type="radio" name="rating" id="r5" value="5"><label for="r5" title="5">★</label>
+                <input type="radio" name="rating" id="r4" value="4"><label for="r4" title="4">★</label>
+                <input type="radio" name="rating" id="r3" value="3"><label for="r3" title="3">★</label>
+                <input type="radio" name="rating" id="r2" value="2"><label for="r2" title="2">★</label>
+                <input type="radio" name="rating" id="r1" value="1"><label for="r1" title="1">★</label>
+              </div>
+            </fieldset>
+            <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <label class="check"><input type="checkbox" name="consent"><span>Я согласен(на) на обработку введённых данных</span></label>
+            <small class="err" data-for="consent"></small>
+            <button class="btn btn--accent send" type="submit"><span>Отправить сообщение</span><i class="spin"></i></button>
+            <p class="status" id="fb-status" role="status" aria-live="polite"></p>
+          </form>
+          <div class="done" id="fb-done" hidden>
+            <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M14 27l8 8 16-17"/></svg>
+            <h3>Спасибо, сообщение отправлено!</h3>
+            <p id="fb-done-text"></p>
+            <button class="btn btn--accent" id="fb-again" type="button">Написать ещё</button>
+          </div>
+        </div>
+      </div>
+      <div class="history" id="fb-history" hidden>
+        <div class="history__head"><h3>Отправленные сообщения</h3><button class="link" id="fb-clear" type="button">Очистить</button></div>
+        <ul id="fb-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <script src="feedback.js"></script>
+</body>
+</html>
